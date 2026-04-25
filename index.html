@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress - Delicious Food Delivered</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FoodExpress</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="signin-btn" id="signinBtn">
+                        <i class="fas fa-user"></i>
+                        <span>Sign In</span>
+                    </button>
+                    <button class="cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Delicious Food <span>Delivered</span> To Your Doorstep</h1>
+                    <p>Craving something tasty? Order your favorite meals from the best restaurants and get them
+                        delivered in minutes. Fresh, hot, and delicious!</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">Order Now</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Restaurants</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10k+</h3>
+                            <p>Food Items</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50k+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/delivery-boy.png" alt="Delivery Boy" class="float-animation">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-star"></i>
+                        <span>Top Rated</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-clock"></i>
+                        <span>Fast Delivery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 0L60 10C120 20 240 40 360 46.7C480 53 600 47 720 36.7C840 27 960 13 1080 13.3C1200 13 1320 27 1380 33.3L1440 40V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V0Z"
+                    fill="white" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>We provide the best food delivery experience with quality service</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/best-quality.png" alt="Best Quality">
+                    </div>
+                    <h3>Best Quality</h3>
+                    <p>We ensure top-quality food from the best restaurants in your city. Every meal is prepared with
+                        care.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/easy-to-order.png" alt="Easy to Order">
+                    </div>
+                    <h3>Easy to Order</h3>
+                    <p>Order your favorite food in just a few clicks. Our user-friendly app makes ordering simple and
+                        fast.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/fast-delivery.png" alt="Fast Delivery">
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your food delivered hot and fresh within 30 minutes. Our delivery partners are always on
+                        time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Menu</h2>
+                <p>Explore our wide range of delicious food items</p>
+            </div>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fast-food">Fast Food</button>
+                <button class="filter-btn" data-filter="italian">Italian</button>
+                <button class="filter-btn" data-filter="asian">Asian</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <div class="menu-card" data-category="fast-food">
+                    <div class="menu-image">
+                        <img src="images/burger.png" alt="Burger">
+                        <div class="menu-badge">Popular</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Classic Burger</h3>
+                        <p>Juicy beef patty with fresh veggies and special sauce</p>
+                        <div class="menu-footer">
+                            <span class="price">$12.99</span>
+                            <button class="add-to-cart" data-name="Classic Burger" data-price="12.99"
+                                data-image="images/burger.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="italian">
+                    <div class="menu-image">
+                        <img src="images/pizza.png" alt="Pizza">
+                        <div class="menu-badge">Hot</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Pepperoni Pizza</h3>
+                        <p>Classic pizza with pepperoni, cheese, and tomato sauce</p>
+                        <div class="menu-footer">
+                            <span class="price">$15.99</span>
+                            <button class="add-to-cart" data-name="Pepperoni Pizza" data-price="15.99"
+                                data-image="images/pizza.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="fast-food">
+                    <div class="menu-image">
+                        <img src="images/fried-chicken.png" alt="Fried Chicken">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Fried Chicken</h3>
+                        <p>Crispy golden fried chicken with secret spices</p>
+                        <div class="menu-footer">
+                            <span class="price">$10.99</span>
+                            <button class="add-to-cart" data-name="Fried Chicken" data-price="10.99"
+                                data-image="images/fried-chicken.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="italian">
+                    <div class="menu-image">
+                        <img src="images/spaghetti.png" alt="Spaghetti">
+                        <div class="menu-badge">New</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Spaghetti Bolognese</h3>
+                        <p>Italian pasta with rich meat sauce and parmesan</p>
+                        <div class="menu-footer">
+                            <span class="price">$13.99</span>
+                            <button class="add-to-cart" data-name="Spaghetti Bolognese" data-price="13.99"
+                                data-image="images/spaghetti.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="italian">
+                    <div class="menu-image">
+                        <img src="images/lasagna.png" alt="Lasagna">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Cheese Lasagna</h3>
+                        <p>Layers of pasta, cheese, and meat sauce baked to perfection</p>
+                        <div class="menu-footer">
+                            <span class="price">$14.99</span>
+                            <button class="add-to-cart" data-name="Cheese Lasagna" data-price="14.99"
+                                data-image="images/lasagna.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="fast-food">
+                    <div class="menu-image">
+                        <img src="images/sandwich.png" alt="Sandwich">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Club Sandwich</h3>
+                        <p>Triple-decker sandwich with chicken, bacon, and veggies</p>
+                        <div class="menu-footer">
+                            <span class="price">$9.99</span>
+                            <button class="add-to-cart" data-name="Club Sandwich" data-price="9.99"
+                                data-image="images/sandwich.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="asian">
+                    <div class="menu-image">
+                        <img src="images/spring-roll.png" alt="Spring Roll">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Spring Rolls</h3>
+                        <p>Crispy vegetable rolls served with sweet chili sauce</p>
+                        <div class="menu-footer">
+                            <span class="price">$7.99</span>
+                            <button class="add-to-cart" data-name="Spring Rolls" data-price="7.99"
+                                data-image="images/spring-roll.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="asian">
+                    <div class="menu-image">
+                        <img src="images/chicken-roll.png" alt="Chicken Roll">
+                        <div class="menu-badge">Popular</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Roll</h3>
+                        <p>Spiced chicken wrapped in a warm flatbread with sauces</p>
+                        <div class="menu-footer">
+                            <span class="price">$8.99</span>
+                            <button class="add-to-cart" data-name="Chicken Roll" data-price="8.99"
+                                data-image="images/chicken-roll.png">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / App Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/mobile-app.png" alt="Mobile App" class="app-mockup">
+                    <div class="about-rating">
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span>4.9 Rating</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Order Anytime, Anywhere With Our App</h2>
+                    <p>Download our mobile app and enjoy seamless food ordering experience. Track your order in
+                        real-time, get exclusive offers, and earn rewards with every order.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Real-time order tracking</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Exclusive app-only discounts</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Multiple payment options</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 customer support</span>
+                        </div>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <span>Download on</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Real reviews from our happy customers</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/profile1.jpeg" alt="John Doe" class="review-avatar">
+                        <div class="review-info">
+                            <h4>John Doe</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Amazing food delivery service! The food always arrives hot and on time. The
+                        app is super easy to use and I love the variety of restaurants available."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/profile2.jpeg" alt="Sarah Smith" class="review-avatar">
+                        <div class="review-info">
+                            <h4>Sarah Smith</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Best food delivery app I've ever used! The tracking feature is accurate and
+                        customer service is very responsive. Highly recommended!"</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/profile3.jpeg" alt="Mike Johnson" class="review-avatar">
+                        <div class="review-info">
+                            <h4>Mike Johnson</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Great discounts and promotions! I order here almost every day. The delivery
+                        guys are always polite and the packaging is excellent."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Become a Delivery Partner</h2>
+                    <p>Join our team and earn money on your own schedule. Flexible hours, competitive pay, and great
+                        benefits.</p>
+                    <a href="#" class="btn btn-white">Apply Now</a>
+                </div>
+                <div class="cta-image">
+                    <img src="images/delivery-boy-with-phone.png" alt="Delivery Partner">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FoodExpress</span>
+                    </a>
+                    <p>Your favorite food, delivered fast and fresh. Order now and enjoy delicious meals at your
+                        doorstep.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, New York, NY 10001</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@foodexpress.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sun: 9AM - 11PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FoodExpress. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-cart-arrow-down"></i>
+                <p>Your cart is empty</p>
+                <span>Add some delicious food!</span>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn btn-primary btn-full">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal-overlay" id="signinOverlay"></div>
+    <div class="signin-modal" id="signinModal">
+        <div class="modal-header">
+            <h3><i class="fas fa-user-circle"></i> Sign In</h3>
+            <button class="close-modal" id="closeSignin">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <form class="signin-form" id="signinForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                    <i class="fas fa-lock"></i>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+            </form>
+            <div class="form-divider">
+                <span>or</span>
+            </div>
+            <div class="social-signin">
+                <button class="social-btn google">
+                    <i class="fab fa-google"></i>
+                    Sign in with Google
+                </button>
+                <button class="social-btn facebook">
+                    <i class="fab fa-facebook-f"></i>
+                    Sign in with Facebook
+                </button>
+            </div>
+            <p class="signup-text">Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle"></i>
+        <span id="notificationText">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
